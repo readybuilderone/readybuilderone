@@ -1,6 +1,6 @@
-# Hi, I'm Yihui 👋
+# Hi, I'm Neo(Yihui) 👋
 
-**Solutions Architect @ AWS | 7 years | Building AI applications for enterprise customers**
+**Sr Solutions Architect @ AWS | 7 years | Building AI applications for enterprise customers**
 
 I help the world's largest tech and gaming companies adopt AI — from proof-of-concept to production. My sweet spot is bridging the gap between cutting-edge AI models and real business value.
 
